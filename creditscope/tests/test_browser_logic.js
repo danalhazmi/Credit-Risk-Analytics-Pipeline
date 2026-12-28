@@ -9,6 +9,7 @@ vm.runInContext('data=seed;rows=data.rows.map(r=>Object.fromEntries(data.fields.
 for (const [r,title] of [['','Risk, seen'],['overview','Portfolio overview'],['portfolio','Case explorer'],['scenario','Scenario studio'],['models','Model evidence'],['report','Research report']]){
   vm.runInContext('location.hash='+JSON.stringify(r)+';render();',context);
   assert(dom.innerHTML.includes(title),r);
+  if(r===''){assert.equal((dom.innerHTML.match(/href="#overview"/g)||[]).length,1);assert.equal((dom.innerHTML.match(/data-risk-bin=/g)||[]).length,20);assert(!dom.innerHTML.includes('media/'));assert.equal(vm.runInContext('heroBins().reduce((a,b)=>a+b,0)',context),1250);}
   assert(!dom.innerHTML.includes('undefined')&&!dom.innerHTML.includes('NaN'),r);
 }
 const scores=vm.runInContext('rows.map(r=>Math.abs(getScore(r).p-r.probability))',context);
