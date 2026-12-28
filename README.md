@@ -1,100 +1,221 @@
 <p align="center">
-  <img src="docs/images/showcase.webp" alt="CreditScope — Credit Risk Intelligence and Predictive Analytics project showcase" width="100%">
+  <img src="docs/images/showcase.webp" width="100%" alt="CreditScope — Credit Risk Intelligence & Predictive Analytics">
 </p>
 
-# CreditScope
-### Credit Risk Intelligence & Predictive Analytics
+<h1 align="center">CREDITSCOPE</h1>
 
-An interactive financial research platform that connects synthetic credit portfolio analysis, predictive modeling, scenario simulation, and explainable risk estimates in one reproducible workflow.
+<p align="center">
+  <strong>Credit Risk Intelligence & Predictive Analytics</strong>
+</p>
 
-**[Explore CreditScope ↗](https://danalhazmi.github.io/Credit-Risk-Analytics-Pipeline/)** — interactive browser demo, no account required.
+<p align="center">
+  An interactive financial research platform integrating credit portfolio analysis, predictive modeling, scenario simulation, model evaluation, and explainable risk analytics.
+</p>
 
-> This is an independent research prototype using entirely synthetic data. It is not a lending, underwriting, credit approval, or eligibility decision system.
+<p align="center">
+  <a href="https://danalhazmi.github.io/Credit-Risk-Analytics-Pipeline/">
+    <strong>VIEW INTERACTIVE PLATFORM →</strong>
+  </a>
+</p>
 
-## Research overview
+<p align="center">
+  <strong>5,000</strong> Synthetic Observations &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>1,250</strong> Holdout Records &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>3</strong> Predictive Models &nbsp;&nbsp;·&nbsp;&nbsp;
+  <strong>0.778</strong> Logistic ROC-AUC
+</p>
 
-| Generated observations | Training records | Holdout records | Models compared | Logistic ROC-AUC |
-| :---: | :---: | :---: | :---: | :---: |
-| 5,000 | 3,750 | 1,250 | 3 | 0.778 |
+<br>
 
-CreditScope extends the original exploratory Python analysis into a complete research workflow. It combines reproducible model development with a browser-based analytical workspace and an optional local API. The original 15-record dataset and its exploratory analysis are preserved separately and excluded from the new experiment.
+---
 
-## Platform capabilities
+## 01 | THE CHALLENGE
 
-| Workspace | What it demonstrates |
-| --- | --- |
-| **Portfolio overview** | Credit exposure, estimated probability distributions, and illustrative risk segmentation. |
-| **Case explorer** | Search, filter, sort, inspect, and export synthetic holdout records as CSV. |
-| **Scenario studio** | Modify hypothetical financial inputs, recalculate an estimate, and inspect the contribution of each model feature. |
-| **Model evidence** | Compare three predictive models using independent holdout results, ROC curves, calibration, and confusion matrices. |
-| **Research report** | Review data methodology, reproducibility, feature definitions, and model limitations; print or save as PDF. |
+Credit risk research requires more than a single predicted probability. Financial exposure, debt obligations, credit characteristics, model performance, and the interpretation of predictions must be examined together to understand how a model behaves.
 
-## Application walkthrough
+CreditScope extends an original exploratory Python analysis into a reproducible machine learning experiment and an interactive financial research workspace.
 
-### Landing page
+The project addresses three questions:
 
-<img src="docs/images/01-landing.webp" alt="CreditScope landing page" width="100%">
+1. How can credit exposure and estimated risk be explored across a portfolio of synthetic financial records?
+2. How do hypothetical changes in financial inputs influence a transparent predictive model?
+3. How can independent evaluation and interpretable model evidence support the assessment of predictive performance?
 
-### Portfolio overview
+The project uses entirely synthetic data. It is a research prototype, not a lending or credit approval system.
 
-Explore 1,250 synthetic holdout cases with an illustrative combined principal of **SAR 92,735,000**. The simulated event rate is 27.0%, compared with a mean logistic model estimate of 27.1%.
+<br>
 
-<img src="docs/images/02-portfolio.webp" alt="Portfolio overview with risk distribution and segmentation" width="100%">
+---
 
-### Case explorer
+## 02 | SYSTEM CAPABILITIES
 
-Inspect individual records, financial attributes, model estimates, risk bands, and simulated outcomes.
+| Area | Capability |
+|---|---|
+| **Credit Portfolio Intelligence** | Analyze illustrative exposure, estimated probability distributions, simulated outcomes, and risk segmentation |
+| **Case Explorer** | Search, filter, sort, inspect, and export synthetic holdout observations |
+| **Predictive Risk Simulation** | Modify hypothetical financial assumptions and recalculate payment, debt-to-income, loan-to-income, and estimated event probability |
+| **Machine Learning Evaluation** | Compare Logistic Regression, Random Forest, and Histogram Gradient Boosting on a shared holdout dataset |
+| **Explainable Risk Analytics** | Examine standardized coefficients, additive feature contributions, ROC curves, confusion matrices, and calibration |
+| **Research Documentation** | Review reproducible methodology, feature definitions, limitations, and a printable research report |
 
-<img src="docs/images/03-case-explorer.webp" alt="Searchable case explorer with synthetic holdout records and CSV export" width="100%">
+<br>
 
-### Scenario studio
+---
 
-Experiment with seven financial inputs: annual income, principal, existing monthly obligations, annual rate, loan term, synthetic credit score, and prior late payments. The interface calculates an illustrative payment, debt-to-income ratio, loan-to-income ratio, and estimated adverse-event probability.
+## 03 | PLATFORM INTERFACE
 
-<img src="docs/images/05-scenario-studio.webp" alt="Scenario studio with financial assumptions and a simulated 73.7 percent probability" width="100%">
+The browser workspace requires no account or external services. It evaluates fictional cases using the exported logistic model entirely in the browser.
 
-<details>
-<summary>Risk explainability and full scenario detail</summary>
+### Landing Page
 
-<img src="docs/images/06-risk-factors.webp" alt="Additive feature contributions relative to the training mean" width="100%">
+The public entry point introduces the financial research platform and provides access to the interactive workspace.
 
-<img src="docs/images/04-scenario-detail.webp" alt="Scenario detail showing the financial inputs, estimated probability and contributions" width="100%">
+<p align="center">
+  <img src="docs/images/01-landing.webp" width="75%" alt="CreditScope landing page">
+</p>
 
-</details>
+<br>
 
-### Model evidence
+### Portfolio Overview
 
-Compare held-out performance and inspect the evidence behind the logistic regression baseline.
+A consolidated view of synthetic credit exposure, simulated event rates, estimated probability distributions, and illustrative risk segments.
 
-<img src="docs/images/07-model-comparison.webp" alt="Model comparison table with performance metrics" width="100%">
+<p align="center">
+  <img src="docs/images/02-portfolio.webp" width="75%" alt="Portfolio overview">
+</p>
 
-<details>
-<summary>ROC curve, confusion matrix, calibration, and interpretability</summary>
+<br>
 
-<img src="docs/images/08-model-evaluation.webp" alt="Logistic ROC curve and confusion matrix" width="100%">
+### Case Explorer
 
-<img src="docs/images/09-calibration.webp" alt="Calibration plot and standardized logistic coefficients" width="100%">
+A searchable table of holdout observations with financial attributes, model estimates, risk bands, and CSV export.
 
-</details>
+<p align="center">
+  <img src="docs/images/03-case-explorer.webp" width="75%" alt="Case explorer">
+</p>
 
-### Research report
+<br>
 
-A concise model card documenting the experiment, its assumptions, evaluation, responsible-use boundaries, and reproducibility. The report can be printed or saved as PDF directly from the workspace.
+### Scenario Studio
 
-<details>
-<summary>View the complete research report</summary>
+Explore a fictional financial profile and recalculate an estimated adverse-event probability by adjusting seven financial inputs.
 
-<img src="docs/images/10-research-report.webp" alt="Full CreditScope research report" width="100%">
+<p align="center">
+  <img src="docs/images/05-scenario-studio.webp" width="75%" alt="Scenario studio">
+</p>
 
-</details>
+<br>
 
-## Architecture
+### Risk Explainability
 
-The research pipeline generates and evaluates the models in Python. Exported observations, metrics, and logistic regression parameters power the static browser workspace. No API service or credentials are required for the public demo.
+Inspect how each standardized model feature contributes to an individual estimate on the log-odds scale relative to the training mean.
+
+<p align="center">
+  <img src="docs/images/06-risk-factors.webp" width="75%" alt="Risk feature contributions">
+</p>
+
+<br>
+
+### Model Evidence
+
+Compare predictive performance across three models using the same 1,250-record holdout sample.
+
+<p align="center">
+  <img src="docs/images/07-model-comparison.webp" width="75%" alt="Model comparison">
+</p>
+
+<br>
+
+### ROC Curve & Confusion Matrix
+
+Examine discrimination and classification outcomes for the logistic regression baseline at the illustrative 0.50 comparison threshold.
+
+<p align="center">
+  <img src="docs/images/08-model-evaluation.webp" width="75%" alt="ROC curve and confusion matrix">
+</p>
+
+<br>
+
+### Calibration & Interpretability
+
+Review predicted versus observed simulated event rates alongside the standardized model coefficients.
+
+<p align="center">
+  <img src="docs/images/09-calibration.webp" width="75%" alt="Calibration and interpretability">
+</p>
+
+<br>
+
+### Research Report
+
+A printable research memorandum describing the dataset, methodology, evaluation, reproducibility, and responsible-use limitations.
+
+<p align="center">
+  <img src="docs/images/10-research-report.webp" width="65%" alt="Research report">
+</p>
+
+<br>
+
+---
+
+## 04 | RESEARCH METHODOLOGY & KEY FINDINGS
+
+### Dataset & Feature Engineering
+
+The new experiment consists of **5,000 synthetic financial records**, generated with random seed 42 and separated using a stratified 75/25 split: **3,750 training observations** and **1,250 independent holdout observations**.
+
+The target represents a simulated adverse credit event over an illustrative 12-month horizon. The original 15-record exploratory dataset remains separate and is not used for model fitting.
+
+| Model feature | Definition |
+|---|---|
+| **Loan-to-income** | Loan principal divided by annual income |
+| **Monthly debt-to-income (DTI)** | Existing monthly obligations plus illustrative scheduled payment, divided by monthly income |
+| **Credit score** | Synthetic numerical credit score |
+| **Loan term** | Repayment duration in months |
+| **Prior late payments** | Simulated historical late-payment count |
+
+The scheduled payment depends on loan principal, annual rate, and term.
+
+### Portfolio Findings
+
+The holdout portfolio represents an illustrative combined principal of **SAR 92,735,000**. Its simulated event rate is **27.0%**, compared with the logistic model's mean estimated probability of **27.1%**.
+
+| Illustrative risk band | Estimated probability | Holdout cases |
+|---|---|---:|
+| Lower | Below 10% | 322 |
+| Moderate | 10% to below 25% | 423 |
+| Elevated | 25% to below 40% | 215 |
+| Higher | 40% and above | 290 |
+
+The probability bands are analytical groupings rather than lending or eligibility thresholds.
+
+### Model Performance
+
+| Model | ROC-AUC | Accuracy | Precision | Recall | F1 | Brier score |
+|---|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | **0.778** | 77.2% | 62.4% | 38.9% | 0.479 | **0.155** |
+| Random Forest | 0.762 | 76.2% | 59.6% | 35.9% | 0.448 | 0.160 |
+| Histogram Gradient Boosting | 0.753 | 76.6% | 59.6% | 40.7% | 0.483 | 0.165 |
+
+Logistic Regression produced the highest ROC-AUC and lowest Brier score in this synthetic experiment. It powers scenario simulation because it supports transparent additive contributions and direct browser inference.
+
+At the 0.50 comparison threshold, the model identified 131 of 337 simulated events, corresponding to 38.9% recall. The accuracy figure should therefore not be interpreted as reliable detection of all adverse events. The threshold is solely for comparative evaluation.
+
+Feature contributions are standardized coefficient contributions on the log-odds scale, not causal effects or SHAP values.
+
+<br>
+
+---
+
+## 05 | SYSTEM ARCHITECTURE & TECHNOLOGY
+
+### Research Architecture
+
+The Python pipeline generates and evaluates the predictive models. Exported observations, evaluation metrics, and fitted logistic parameters support the interactive browser workspace and optional local API.
 
 ```mermaid
-flowchart TD
-    A["Synthetic financial data<br/>5,000 observations"] --> B["Feature engineering<br/>and simulated outcome"]
+flowchart TB
+    A["Synthetic financial data · 5,000"] --> B["Feature engineering and simulated outcome"]
     B --> C["Stratified 75/25 split"]
     C --> D["Training set · 3,750"]
     C --> E["Holdout set · 1,250"]
@@ -104,65 +225,33 @@ flowchart TD
     F --> H["Logistic model parameters"]
     G --> I["Exported research.json"]
     H --> I
-    I --> J["Static browser workspace<br/>GitHub Pages"]
+    I --> J["Static browser workspace · GitHub Pages"]
     I --> K["Optional local FastAPI"]
-    J --> L["Portfolio · Cases · Scenarios<br/>Model evidence · Report"]
+    J --> L["Portfolio · Cases · Scenarios · Evidence · Report"]
 ```
 
-## Data and methodology
-
-- **Data generation:** 5,000 fictional financial records, reproducible with random seed 42.
-- **Target:** a simulated adverse credit event over an illustrative 12-month horizon, sampled from a documented synthetic process.
-- **Feature engineering:** loan-to-income, total monthly DTI, credit score, loan term, and prior late payments.
-- **Evaluation:** a stratified 75/25 train/holdout split; holdout observations are not used for fitting.
-- **Modeling:** Logistic Regression, Random Forest, and Histogram Gradient Boosting.
-- **Inference:** exported logistic coefficients, means, scales, and intercept enable local browser scoring.
-- **Interpretability:** additive standardized feature contributions on the log-odds scale, relative to the training mean; these are not causal effects or SHAP values.
-
-The two financial ratios are intentionally distinct:
-
-| Feature | Definition |
-| --- | --- |
-| Loan-to-income | Loan principal / annual income |
-| Monthly DTI | (Existing monthly obligations + illustrative scheduled monthly payment) / monthly income |
-
-The scheduled payment depends on principal, annual rate, and term. The annual rate influences DTI through that payment.
-
-## Model performance
-
-Measured on the same 1,250-record synthetic holdout sample.
-
-| Model | ROC-AUC | Accuracy | Precision | Recall | F1 | Brier score |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Logistic Regression | **0.778** | 77.2% | 62.4% | 38.9% | 0.479 | **0.155** |
-| Random Forest | 0.762 | 76.2% | 59.6% | 35.9% | 0.448 | 0.160 |
-| Histogram Gradient Boosting | 0.753 | 76.6% | 59.6% | 40.7% | 0.483 | 0.165 |
-
-Logistic regression powers the simulator because it supports transparent additive explanations. It also achieved the highest ROC-AUC and lowest Brier score in this experiment. Its recall at the comparison threshold is only 38.9%, so the reported accuracy must not be interpreted as reliable detection of all simulated events.
-
-The 0.50 classification threshold is used only for comparative evaluation. The risk bands are visual groupings, not eligibility rules.
-
-| Illustrative band | Estimated probability | Holdout cases |
-| --- | --- | ---: |
-| Lower | Below 10% | 322 |
-| Moderate | 10% to below 25% | 423 |
-| Elevated | 25% to below 40% | 215 |
-| Higher | 40% and above | 290 |
-
-## Tools and technologies
+### Technology Stack
 
 | Layer | Technologies |
-| --- | --- |
-| Data generation & processing | Python, Pandas, NumPy |
-| Machine learning & evaluation | Scikit-learn |
-| Optional local API | FastAPI, Uvicorn |
-| User interface | HTML, CSS, JavaScript |
-| Static deployment | GitHub Pages |
+|---|---|
+| **Data Generation & Processing** | Python, Pandas, NumPy |
+| **Predictive Modeling & Evaluation** | Scikit-learn |
+| **Optional Backend** | FastAPI, Uvicorn |
+| **Frontend & Visualization** | HTML, CSS, JavaScript |
+| **Model Export & Integration** | JSON, browser-based logistic inference |
+| **Validation** | Python unittest, FastAPI TestClient, Node.js |
+| **Deployment** | GitHub Pages |
 
-## Repository structure
+The hosted platform runs independently of the optional API. The research and browser-logic tests verify synthetic data reproducibility, the exported predictions, input validation, route rendering, filtering, and scenario sensitivity.
+
+<br>
+
+---
+
+## 06 | PROJECT STRUCTURE
 
 ```text
-.
+Credit-Risk-Analytics-Pipeline/
 ├── README.md
 ├── docs/
 │   └── images/                 # Showcase and application screenshots
@@ -184,9 +273,17 @@ The 0.50 classification threshold is used only for comparative evaluation. The r
 └── debt_to_income_vs_status.png
 ```
 
-## Run locally
+The original Python analysis, CSV dataset, and exploratory charts are retained for project history. GitHub Pages serves the redesigned static application from the `gh-pages` branch.
 
-Clone the repository and start the static application:
+<br>
+
+---
+
+## 07 | INSTALLATION & EXECUTION
+
+### Browser Application
+
+Open the public interactive platform from the link at the top of this README, or clone the repository and serve the static application locally.
 
 ```bash
 git clone https://github.com/danalhazmi/Credit-Risk-Analytics-Pipeline.git
@@ -194,25 +291,23 @@ cd Credit-Risk-Analytics-Pipeline/creditscope
 python -m http.server 8765 --directory static
 ```
 
-Open [localhost:8765](http://localhost:8765). All demo inputs are processed in the browser; no credentials or external API calls are required.
+Open `http://localhost:8765` in a browser.
 
-<details>
-<summary>Regenerate the experiment and run the optional API</summary>
+### Local Research Pipeline & API
 
-From the `creditscope/` directory, use Python 3.10+:
+From the `creditscope/` directory, use Python 3.10 or later:
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+# Activate the virtual environment for your operating system.
 pip install -r requirements.txt
 python train.py
 python -m uvicorn server:app --host 127.0.0.1 --port 8765
 ```
 
-Local API documentation: [localhost:8765/docs](http://localhost:8765/docs). Stop the static server before starting the API on the same port. GitHub Pages hosts only the static application.
+Stop the static server before starting the local API on the same port. Interactive API documentation is available at `http://127.0.0.1:8765/docs`.
 
-Validation commands:
+### Validation
 
 ```bash
 pip install httpx
@@ -220,14 +315,24 @@ python tests/test_research.py
 node tests/test_browser_logic.js
 ```
 
-See [development documentation](creditscope/README.md) for more details.
+See [local development documentation](creditscope/README.md) for additional details.
 
-</details>
+### Project Scope
 
-## Limitations and responsible use
+CreditScope is an independent, AI-assisted portfolio research prototype. All modeled financial records and outcomes are synthetic. No real credit bureau records, borrower applications, or lending decisions are used. No real-world fairness, calibration, regulatory compliance, or production underwriting performance has been established. Do not enter real customer or confidential financial data.
 
-All results describe the synthetic data-generation experiment only. No actual credit bureau records, borrower applications, or real-world lending outcomes are used in model training. No real-world calibration, fairness, regulatory compliance, or production underwriting performance has been established. Do not enter real customer or confidential financial data.
+<br>
 
 ---
 
-[GitHub](https://github.com/danalhazmi)
+<p align="center">
+  <strong>Designed & Developed by Dana Alhazmi</strong>
+</p>
+
+<p align="center">
+  Financial Analytics · Machine Learning · Predictive Modeling · Explainable Analytics · Visual Design
+</p>
+
+<p align="center">
+  <a href="https://github.com/danalhazmi">GitHub</a>
+</p>
