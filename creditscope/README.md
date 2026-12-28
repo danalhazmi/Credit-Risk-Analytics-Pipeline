@@ -74,7 +74,7 @@ Set `CHROMIUM_PATH` to use a custom Chromium installation. The interactive brows
 
 ## Design and deployment
 
-An original financial-editorial visual identity: warm ivory, oxblood, restrained typography, Playfair Display, Manrope and DM Mono. The landing visualization is an interactive histogram computed from the 1,250 synthetic holdout predictions; it uses no stock or generated imagery. Fonts are bundled with their licenses. The browser application is plain HTML, CSS and JavaScript; the experimental models use Python, pandas and scikit-learn.
+An original financial-editorial visual identity: warm ivory, oxblood, restrained typography, Playfair Display, Manrope and DM Mono. The compact landing illustration depicts a fictional portfolio review and is generated for illustrative purposes; it does not depict actual borrowers, records, or institutions. The portfolio overview retains the histogram computed from the 1,250 synthetic holdout predictions. Fonts are bundled with their licenses. The browser application is plain HTML, CSS and JavaScript; the experimental models use Python, pandas and scikit-learn.
 
 The static directory can be deployed to a static host when the repository owner approves publication. The optional API requires a Python host and is not deployed by GitHub Pages.
 
