@@ -74,7 +74,7 @@ Set `CHROMIUM_PATH` to use a custom Chromium installation. The interactive brows
 
 ## Design and deployment
 
-An original financial-editorial visual identity: warm ivory, oxblood, restrained typography, Playfair Display, Manrope and DM Mono. The architectural editorial illustration is AI-generated and depicts a fictional building. Fonts are bundled with their licenses. The browser application is plain HTML, CSS and JavaScript; the experimental models use Python, pandas and scikit-learn.
+An original financial-editorial visual identity: warm ivory, oxblood, restrained typography, Playfair Display, Manrope and DM Mono. The financial-research editorial illustration is AI-generated and depicts conceptual charts, not measured research results. Fonts are bundled with their licenses. The browser application is plain HTML, CSS and JavaScript; the experimental models use Python, pandas and scikit-learn.
 
 The static directory can be deployed to a static host when the repository owner approves publication. The optional API requires a Python host and is not deployed by GitHub Pages.
 
