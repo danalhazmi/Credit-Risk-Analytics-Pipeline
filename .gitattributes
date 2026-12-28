@@ -1,0 +1,4 @@
+# Identify the original, hand-maintained browser source files.
+creditscope/static/index.html linguist-language=HTML linguist-detectable -linguist-generated -linguist-vendored
+creditscope/static/styles.css linguist-language=CSS linguist-detectable -linguist-generated -linguist-vendored
+creditscope/static/app.js linguist-language=JavaScript linguist-detectable -linguist-generated -linguist-vendored
